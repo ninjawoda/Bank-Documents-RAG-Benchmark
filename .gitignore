@@ -1,0 +1,37 @@
+# Baza wektorowa
+chroma_db/
+*.db
+*.sqlite3
+
+# Pliki chunków
+chunks.json
+*.json
+
+# Dokumenty źródłowe
+bank_documents/
+cleaned_texts/
+extracted_texts/
+chunked_texts/
+simple_chunked_texts/
+
+# Środowisko wirtualne
+venv/
+env/
+.venv/
+
+# Pliki tymczasowe
+*.log
+*.tmp
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System
+.DS_Store
+Thumbs.db
